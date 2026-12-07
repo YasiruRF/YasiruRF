@@ -85,7 +85,7 @@ I move across the full stack of a physical system, from the silicon and signal t
 | 🎮 **[godot-mcp](https://github.com/YasiruRF/godot-mcp)** | TypeScript · MCP · Godot 4 | Model Context Protocol server for editing `.tscn`/`.gd` files and driving a live Godot 4 editor over WebSocket. |
 | 📡 **[Praxis-Trace](https://github.com/YasiruRF/Praxis-Trace)** | JavaScript · Web | Zero-install browser-based UART / ASCII / Hex serial frame and protocol timing inspector. |
 | 🚪 **[3d-invite](https://github.com/YasiruRF/3d-invite)** | Three.js · WebGL2 | Interactive 3D invitation featuring offline GPU path-traced lightmaps, planar floor reflections, and bloom. |
-| 🦾 **[mxen2003-project](https://github.com/YasiruRF/mxen2003-project)** | AVR C · PlatformIO | ATmega2560 embedded systems project with modular serial, ADC, timer, and HD44780 LCD drivers. |
+| 🦾 **[autonomous-rover](https://github.com/YasiruRF/autonomous-rover)** | AVR C · PlatformIO | ATmega2560 autonomous & RC rover with UART packet framing, range sensors, and servo control. |
 
 <br>
 
