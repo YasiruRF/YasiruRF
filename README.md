@@ -75,12 +75,17 @@ I move across the full stack of a physical system, from the silicon and signal t
 
 | Project | Stack | What it does |
 |---|---|---|
-| 🤖 **[nos](https://github.com/YasiruRF/nos)** | ROS2 · Python | Node Orchestration System for ROS2 — managing and coordinating robotic nodes. *In development.* |
-| 🕷️ **ESP32 Hexapod** | ESP32 · C++ | Pet-like hexapod robot with expressive, personality-driven movement behavior (Ongoing) |
-| 🦾 **[mxen2003-project](https://github.com/YasiruRF/mxen2003-project)** | C · Embedded | Autonomous path navigation and remote-controlled car (MXEN2003). |
-| 🦿 **ROS2 Dobot Control** | ROS2 · Python | ROS2-based control pipeline for a Dobot Magician robotic arm (MXEN3005). |
-| 🔍 **Project Whimsy** | RF Hardware · Mobile App | Handheld RF scanner + companion app to detect hidden cameras and spyware, built with a teammate (Ongoing) |
-| 🧠 **ANN from Scratch** | NumPy · Python | Neural network built with NumPy only — two architectures, grid-searched hyperparameters, task-allocation prediction. |
+| 🤖 **[nos](https://github.com/YasiruRF/nos)** | ROS 2 · Python | Declarative domain-specific language (DSL) for orchestrating ROS 2 robotics nodes ([docs](https://github.com/YasiruRF/nos-documentation)). |
+| 🌿 **[PepperSTM](https://github.com/YasiruRF/PepperSTM)** | STM32L0 · Embedded C · ThingSpeak | Agricultural IoT environmental monitor (DHT22, LDR, I2C OLED, PWM buzzer, ESP-01S Wi-Fi) with 3-tier mite-risk alerts & live web dashboard. |
+| 🛩️ **[talos-vtol](https://github.com/YasiruRF/talos-vtol)** | Webots · SolidWorks · Robotics | Tiltrotor VTOL UAV forest simulation generated from SolidWorks CAD (`~2 m` wingspan). |
+| 🗺️ **[turtlebot-slam](https://github.com/YasiruRF/turtlebot-slam)** | ROS 2 Jazzy · SLAM · Docker | Hector SLAM on TurtleBot 4 across Webots, Gazebo, and real hardware with a self-contained Docker web dashboard. |
+| 🧠 **[delphi](https://github.com/YasiruRF/delphi)** | Python · Knowledge Graph · OCR | Deterministic-first knowledge graph engine for multi-hop question answering across mixed-format archives. |
+| 🔍 **[ReviewBOT](https://github.com/YasiruRF/ReviewBOT)** | Python · FastAPI · Docker | Provider-independent, BYOK AI-powered GitHub Pull Request review application. |
+| 📄 **[PHOENIX](https://github.com/YasiruRF/PHOENIX)** | Python · FastAPI · CLI | Evidence-backed CV builder, audience-specific tailoring, and ATS readability tester. |
+| 🎮 **[godot-mcp](https://github.com/YasiruRF/godot-mcp)** | TypeScript · MCP · Godot 4 | Model Context Protocol server for editing `.tscn`/`.gd` files and driving a live Godot 4 editor over WebSocket. |
+| 📡 **[Praxis-Trace](https://github.com/YasiruRF/Praxis-Trace)** | JavaScript · Web | Zero-install browser-based UART / ASCII / Hex serial frame and protocol timing inspector. |
+| 🚪 **[3d-invite](https://github.com/YasiruRF/3d-invite)** | Three.js · WebGL2 | Interactive 3D invitation featuring offline GPU path-traced lightmaps, planar floor reflections, and bloom. |
+| 🦾 **[mxen2003-project](https://github.com/YasiruRF/mxen2003-project)** | AVR C · PlatformIO | ATmega2560 embedded systems project with modular serial, ADC, timer, and HD44780 LCD drivers. |
 
 <br>
 
